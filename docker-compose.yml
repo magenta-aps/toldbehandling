@@ -123,7 +123,7 @@ services:
       - MAKE_MIGRATIONS=true
       - MIGRATE=true
       - TEST=false
-      - ECHO_INTERFACE=http://localhost:8040
+      - ECHO_INTERFACE=http://localhost:8040/admin/
     networks:
       - default
       - database
